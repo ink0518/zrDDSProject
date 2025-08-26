@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 将父类从 android:Theme.Material.Light.NoActionBar 改为 Theme.AppCompat.Light.NoActionBar -->
+    <style name="Theme.DrawAndGuess" parent="Theme.AppCompat.Light.NoActionBar" />
+</resources>
